@@ -1,118 +1,345 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Israt Tamanna Niharika | Genetic Engineering &amp; Biotechnology</title>
-<meta name="description" content="Portfolio of Israt Tamanna Niharika: B.Sc. in Genetic Engineering and Biotechnology, University of Rajshahi. Molecular biology, protein science and computational biology.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Israt Tamanna Niharika | Genetic Engineering &amp; Biotechnology</title>
+  <meta name="description" content="Academic portfolio of Israt Tamanna Niharika, M.S. student in Genetic Engineering and Biotechnology, University of Rajshahi, Bangladesh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <a class="brand" href="#top">I. T. Niharika</a>
-  <nav aria-label="Primary">
-    <a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-  </nav>
-</header>
+  <div class="progress" id="progress"></div>
 
-<main id="main">
-<section class="hero" id="top">
-  <div class="hero-text">
-    <div class="portrait">
-      <img src="profile.jpg" alt="Portrait of Israt Tamanna Niharika" width="132" height="132" onerror="this.parentNode.classList.add('noimg');this.remove()">
-      <span class="initials" aria-hidden="true">IN</span>
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand"><span class="brand-mark">ITN</span><span class="brand-text">Israt Tamanna Niharika</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
     </div>
-    <h1>Israt Tamanna Niharika</h1>
-    <p class="lead">Genetic engineering and biotechnology graduate, now an MS student at the University of Rajshahi. I work across the wet lab and the computer: from plasmid constructs and HPLC to protein structure prediction and docking.</p>
-    <p class="cta">
-      <a class="btn primary" href="mailto:israt.t.niharika@gmail.com">Email me</a>
-      <a class="btn" href="https://bit.ly/4n2DUfw" target="_blank" rel="noopener">Google Scholor</a>
-       <a class="btn" href="https://www.linkedin.com/in/israt-tamanna-niharika-454854238/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="ISRAT_CV.pdf" download>Download CV</a>
-    </p>
-  </div>
-</section>
+  </header>
 
-<section id="about">
-  <h2>About</h2>
-  <div class="prose">
-    <p>I completed my B.Sc. in Genetic Engineering and Biotechnology at the University of Rajshahi (CGPA 3.66/4.00) in April 2026 and began my MS in the same field in August 2026.</p>
-    <p>My lab experience covers DNA and plasmid work, bacterial culture and transformation, and chromatographic assays. On the computational side I design proteins, run molecular docking and study how SNPs change protein structure and function. My final year project combined both: an in silico study of a PET-degrading hydrolase, plus the vector construction to express it in <em>E. coli</em>.</p>
-  </div>
-</section>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><i class="fa-solid fa-dna"></i> Genetic Engineering &amp; Biotechnology</p>
+        <h1>Israt Tamanna <span class="grad">Niharika</span></h1>
+        <p class="role">M.S. Student &middot; University of Rajshahi, Bangladesh</p>
+        <p class="typed-line">Working on <span id="typed" class="typed"></span><span class="caret">|</span></p>
+        <div class="hero-cta">
+          <a href="#publications" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> Publications</a>
+          <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-paper-plane"></i> Get in touch</a>
+        </div>
+        <div class="socials">
+          <a href="mailto:israt.t.niharika@gmail.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/israt-tamanna-niharika-454854238/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://orcid.org/0009-0002-6196-1035" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid"></i></a>
+          <a href="https://www.researchgate.net/profile/Israt-Niharika-2" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
+          <a href="https://bit.ly/4n2DUfw" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-ring">
+          <img src="profile.jpg" alt="Israt Tamanna Niharika" id="profileImg" />
+          <div class="photo-fallback" id="photoFallback">ITN</div>
+        </div>
+        <div class="float-card fc1"><i class="fa-solid fa-award"></i><div><strong>NST Fellowship</strong><span>Shortlisted 2026&ndash;27</span></div></div>
+        <div class="float-card fc2"><i class="fa-solid fa-file-lines"></i><div><strong>Biologia</strong><span>Co-author, 2025</span></div></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+  </section>
 
-<section id="education">
-  <h2>Education</h2>
-  <ol class="rows">
-    <li><div class="when">Aug 2026 – 2027</div><div><h3>MS, Genetic Engineering and Biotechnology</h3><p>University of Rajshahi. In progress.</p></div></li>
-    <li><div class="when">Dec 2021 – Apr 2026</div><div><h3>B.Sc., Genetic Engineering and Biotechnology</h3><p>University of Rajshahi. CGPA 3.66/4.00.</p></div></li>
-    <li><div class="when">2020</div><div><h3>Higher Secondary Certificate</h3><p>Cox’s Bazar Government College. GPA 5.00/5.00.</p></div></li>
-    <li><div class="when">2017</div><div><h3>Secondary School Certificate</h3><p>Cox’s Bazar Govt. Girls’ High School. GPA 5.00/5.00.</p></div></li>
-  </ol>
-</section>
+  <!-- ============ STATS ============ -->
+  <section class="stats-wrap">
+    <div class="container stats">
+      <div class="stat reveal"><span class="num" data-count="3.66" data-dec="2">0</span><span class="lbl">B.Sc. CGPA (of 4.00)</span></div>
+      <div class="stat reveal"><span class="num" data-count="1">0</span><span class="lbl">Peer-reviewed publication</span></div>
+      <div class="stat reveal"><span class="num" data-count="3">0</span><span class="lbl">Research projects</span></div>
+      <div class="stat reveal"><span class="num" data-count="5.00" data-dec="2">0</span><span class="lbl">GPA in SSC &amp; HSC</span></div>
+    </div>
+  </section>
 
-<section id="research">
-  <h2>Research and projects</h2>
-  <ol class="rows">
-    <li><div class="when">Research intern</div><div><h3>Molecular Biology and Protein Science Laboratory</h3><p class="meta">University of Rajshahi. Supervisor: Prof. Md. Abu Reza, PhD (NUS, Singapore)</p>
-      <ul><li>DNA extraction, gel electrophoresis and identification of illicit drugs (Yaba, heroin, methamphetamine and others).</li><li>Bacterial cell culture, competent cell preparation, transcription and HPLC assays.</li></ul></div></li>
-    <li><div class="when">B.Sc. final year project</div><div><h3>PET-degrading α/β hydrolase from <em>Comamonas testosteroni</em></h3><p class="meta">University of Rajshahi. Supervisor: Kazi Faisal Hoque, PhD</p>
-      <ul><li>In silico characterization of the enzyme and recombinant vector construction for heterologous expression in <em>E. coli</em> BL21(DE3).</li></ul></div></li>
-    <li><div class="when">Computational biology</div><div><h3>PTEN SNPs in autism spectrum disorder</h3><p class="meta">Manuscript in preparation</p>
-      <ul><li>Structural and functional impact of non-synonymous PTEN SNPs, using protein design, molecular docking and SNP distribution and clinical significance analysis with NCBI resources.</li></ul></div></li>
-  </ol>
-</section>
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">01 &middot; About</span><h2>About me</h2></div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Biotechnology graduate and current M.S. student at the University of Rajshahi, trained in recombinant DNA technology, bacterial expression systems, protein analysis and structure-based computational biology.</p>
+          <p>My undergraduate thesis took a PET-degrading hydrolase from <em>in silico</em> characterisation, through modelling and docking, to cloning in pET-21(a+) for expression in <em>E. coli</em> BL21(DE3). I have co-authored a peer-reviewed review on biofilms and antibiotic resistance (<em>Biologia</em>, 2025) and was shortlisted for the NST Fellowship 2026&ndash;2027.</p>
+          <p>I grew up in a conservative rural community and am the first girl from my village to complete a university degree. That journey shapes how I work: I lead a student research committee, mentor final-year students at the bench, and teach underprivileged children as a volunteer. I want to build a research career in Bangladesh that turns biotechnology into better healthcare, and that opens the same doors for other young women.</p>
+          <div class="sdg-row">
+            <span class="chip">SDG 3 &middot; Good health</span>
+            <span class="chip">SDG 4 &middot; Quality education</span>
+            <span class="chip">SDG 5 &middot; Gender equality</span>
+            <span class="chip">SDG 9 &middot; Innovation</span>
+          </div>
+        </div>
+        <aside class="glance card reveal">
+          <h3><i class="fa-solid fa-graduation-cap"></i> At a glance</h3>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> Rajshahi, Bangladesh</li>
+            <li><i class="fa-solid fa-building-columns"></i> M.S. Genetic Engineering &amp; Biotechnology (in progress)</li>
+            <li><i class="fa-solid fa-medal"></i> B.Sc. (Hons), CGPA 3.66 / 4.00</li>
+            <li><i class="fa-solid fa-award"></i> Shortlisted, NST Research Fellowship 2026&ndash;2027</li>
+            <li><i class="fa-solid fa-users"></i> Head, Research &amp; Innovation Committee, HG-Omics</li>
+            <li><i class="fa-solid fa-language"></i> Bengali (native), English (full professional)</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
 
-<section id="publications">
-  <h2>Publications</h2>
-  <ul class="pubs">
-    <li>Biswas, S., Ahmed, M., Das, P., <strong>Niharika, I. T.</strong>, Das, S. C., Shayla, Mst. U., Mita, M. A., Biswas, S., Hasan, Md. R., Zaman, S., &amp; Saleh, Md. A. (2025). Biofilms: Mechanisms, quorum sensing, antibiotic resistance, and implications in the food industry. <em>Biologia</em>, 80(7), 1803–1821. <a href="https://doi.org/10.1007/s11756-025-01953-0" target="_blank" rel="noopener">doi.org/10.1007/s11756-025-01953-0</a></li>
-    <li>Chowdhury, M. A., Billah, M. M., Mostafa, S., Noor, S., <strong>Niharika, I. T.</strong>, &amp; Rahman, M. H. Structural and functional impact of PTEN non-synonymous SNPs in autism spectrum disorder: A computational approach. <span class="tag">In preparation</span></li>
-  </ul>
-</section>
+  <!-- ============ RESEARCH INTERESTS ============ -->
+  <section class="section alt" id="research">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">02 &middot; Research</span><h2>Research interests</h2></div>
+      <div class="interest-grid">
+        <div class="interest card reveal"><div class="ic"><i class="fa-solid fa-bacteria"></i></div><h3>Antimicrobial resistance</h3><p>Biofilms, quorum sensing and the mechanisms that make bacteria resistant to antibiotics.</p></div>
+        <div class="interest card reveal"><div class="ic"><i class="fa-solid fa-flask"></i></div><h3>Recombinant protein expression</h3><p>Vector design and heterologous expression in bacterial systems such as <em>E. coli</em> BL21(DE3).</p></div>
+        <div class="interest card reveal"><div class="ic"><i class="fa-solid fa-recycle"></i></div><h3>Enzymatic plastic degradation</h3><p>Characterising PET-degrading hydrolases as a route to reducing plastic waste.</p></div>
+        <div class="interest card reveal"><div class="ic"><i class="fa-solid fa-cubes"></i></div><h3>Computational drug design</h3><p>Protein structure prediction, homology modelling and molecular docking.</p></div>
+        <div class="interest card reveal"><div class="ic"><i class="fa-solid fa-dna"></i></div><h3>Variant analysis</h3><p>Structural and functional impact of non-synonymous SNPs in disease-related genes.</p></div>
+      </div>
+    </div>
+  </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <dl class="skills">
-    <div><dt>Wet lab</dt><dd>Sample preparation, bacterial culture and identification, DNA and plasmid extraction, gel electrophoresis, PCR, Sanger sequencing, restriction digestion and ligation, competent cells and transformation, SDS-PAGE, HPLC, UV-Vis spectroscopy, colorimetric tests, aseptic technique.</dd></div>
-    <div><dt>Computational</dt><dd>PCR primer design, codon optimization, protein structure prediction (AlphaFold 3, homology modeling), molecular docking, drug design, data analysis with Excel, Python and GraphPad Prism.</dd></div>
-    <div><dt>Regulatory</dt><dd>Good Laboratory Practices (GLP), familiarity with GMP workflows, data integrity and compliance documentation.</dd></div>
-  </dl>
-</section>
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">03 &middot; Experience</span><h2>Research experience</h2></div>
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card card">
+            <div class="tl-top"><h3>Undergraduate Thesis Researcher</h3><span class="date">2025 &ndash; 2026</span></div>
+            <p class="org">Dept. of Genetic Engineering &amp; Biotechnology, University of Rajshahi &middot; Supervisor: Prof. Kazi Faisal Hoque, PhD</p>
+            <ul>
+              <li>Characterised a PET-degrading &alpha;/&beta; hydrolase from <em>Comamonas testosteroni</em> <em>in silico</em>: sequence and domain analysis, homology modelling and structure validation, active-site prediction and molecular docking against PET-derived substrates.</li>
+              <li>Designed and constructed a recombinant expression vector, cloning the codon-optimised hydrolase gene into pET-21(a+) and transforming <em>E. coli</em> BL21(DE3) for heterologous expression.</li>
+              <li>Carried out primer design, restriction digestion and ligation, competent-cell preparation, bacterial transformation, plasmid extraction and SDS-PAGE analysis of expressed protein.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card card">
+            <div class="tl-top"><h3>Research Intern</h3><span class="date"><span class="placeholder">[start date]</span> &ndash; present</span></div>
+            <p class="org">Molecular Biology and Protein Science Laboratory (MBPSL), University of Rajshahi &middot; Supervisor: Prof. Md. Abu Reza, PhD</p>
+            <ul>
+              <li>Performed DNA extraction, agarose gel electrophoresis and bacterial cell culture as part of routine molecular workflows.</li>
+              <li>Contributed to forensic drug-identification assays (methamphetamine, heroin and other controlled substances) using chromatographic methods including HPLC.</li>
+              <li>Prepared competent cells and carried out bacterial transformation; supported protein purification and analytical assays in a multi-project laboratory.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card card">
+            <div class="tl-top"><h3>Bioinformatics &amp; Computational Biology Research</h3><span class="date">2023 &ndash; present</span></div>
+            <p class="org">University of Rajshahi &middot; Collaborative project</p>
+            <ul>
+              <li>Investigating the structural and functional impact of non-synonymous SNPs in <em>PTEN</em> in autism spectrum disorder, using an NCBI-based variant pipeline, pathogenicity prediction, stability analysis and structural modelling.</li>
+              <li>Working knowledge of protein structure prediction (AlphaFold v3, homology modelling), molecular docking, structure-based drug design and SNP distribution analysis.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="training">
-  <h2>Courses, conferences and workshops</h2>
-  <ol class="rows">
-    <li><div class="when">Fall 2024</div><div><h3>ScienSpur: Cell Biology</h3><p>Lakshmi Mittal &amp; Family South Asian Institute, Harvard University.</p></div></li>
-    <li><div class="when">Fall 2023</div><div><h3>ScienSpur: Molecular Genetics</h3><p>Lakshmi Mittal &amp; Family South Asian Institute, Harvard University.</p></div></li>
-    <li><div class="when">Apr 2024</div><div><h3>International Scientific Conference 2024</h3><p>“Advances and Challenges through Translational Research in Biological Sciences”, University of Rajshahi.</p></div></li>
-    <li><div class="when">Apr 2024</div><div><h3>GEB journal club: “The COVID Experience of an ID Physician from India”</h3><p>University of Rajshahi.</p></div></li>
-    <li><div class="when">Mar 2024</div><div><h3>GEB journal club: “How Computers are Revolutionizing Biology”</h3><p>University of Rajshahi.</p></div></li>
-    <li><div class="when">Workshop</div><div><h3>Research Methodology and Computer-Aided Drug Design</h3><p>3-day hands-on training with the <a href="https://www.researchgate.net/lab/ABCD-Laboratory-Bangladesh-Md-Junaid" target="_blank" rel="noopener">ABCD Laboratory</a>.</p></div></li>
-  </ol>
-</section>
+  <!-- ============ PUBLICATIONS ============ -->
+  <section class="section alt" id="publications">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">04 &middot; Publications</span><h2>Publications</h2></div>
+      <div class="pub-filters reveal">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="peer">Peer-reviewed</button>
+        <button class="filter" data-filter="prep">In preparation</button>
+      </div>
+      <div class="pubs">
+        <article class="pub card reveal" data-type="peer">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="badge badge-teal">Peer-reviewed &middot; Review</span>
+            <h3>Biofilms: mechanisms, quorum sensing, antibiotic resistance, and implications in the food industry</h3>
+            <p class="authors">Biswas, S., Ahmed, M., Das, P., <strong>Niharika, I. T.</strong>, Das, S. C., Shayla, Mst. U., Mita, M. A., Biswas, S., Hasan, Md. R., Zaman, S., &amp; Saleh, Md. A.</p>
+            <p class="venue"><em>Biologia</em>, 80(7), 1803&ndash;1821</p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1007/s11756-025-01953-0" target="_blank" rel="noopener" class="pill"><i class="fa-solid fa-link"></i> DOI</a>
+              <button class="pill copy-cite" data-cite="Biswas, S., Ahmed, M., Das, P., Niharika, I. T., Das, S. C., Shayla, Mst. U., Mita, M. A., Biswas, S., Hasan, Md. R., Zaman, S., &amp; Saleh, Md. A. (2025). Biofilms: mechanisms, quorum sensing, antibiotic resistance, and implications in the food industry. Biologia, 80(7), 1803–1821. https://doi.org/10.1007/s11756-025-01953-0"><i class="fa-regular fa-copy"></i> Copy citation</button>
+            </div>
+          </div>
+        </article>
+        <article class="pub card reveal" data-type="prep">
+          <div class="pub-year">In prep.</div>
+          <div class="pub-body">
+            <span class="badge badge-purple">Manuscript in preparation</span>
+            <h3>Structural and functional impact of <em>PTEN</em> non-synonymous SNPs in autism spectrum disorder: a computational approach</h3>
+            <p class="authors">Chowdhury, M. A.-B., Billah, Md. M., Mostafa, S., Noor, S., <strong>Niharika, I. T.</strong>, &amp; Rahman, Md. H.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="volunteering">
-  <h2>Volunteering</h2>
-  <ol class="rows">
-    <li><div class="when">2021 – 2023</div><div><h3>Bangladesh Biology Olympiad</h3><p>Helped organize academic events, coordinated participants and supported science outreach for students.</p></div></li>
-    <li><div class="when">Ongoing</div><div><h3>Nabojagoron Foundation</h3><p>Mentored and organized learning sessions for underprivileged children.</p></div></li>
-    <li><div class="when">Ongoing</div><div><h3>Blood donor</h3><p>Regular participant in voluntary blood donation programs.</p></div></li>
-  </ol>
-</section>
+  <!-- ============ EDUCATION ============ -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">05 &middot; Education</span><h2>Education</h2></div>
+      <div class="edu-grid">
+        <div class="edu card reveal">
+          <span class="date">May 2026 &ndash; Nov 2027 (expected)</span>
+          <h3>M.S. in Genetic Engineering and Biotechnology</h3>
+          <p class="org">University of Rajshahi, Bangladesh</p>
+          <span class="badge badge-purple">In progress</span>
+        </div>
+        <div class="edu card reveal">
+          <span class="date">Dec 2021 &ndash; Apr 2026</span>
+          <h3>B.Sc. (Honours) in Genetic Engineering and Biotechnology</h3>
+          <p class="org">University of Rajshahi, Bangladesh</p>
+          <span class="badge badge-teal">CGPA 3.66 / 4.00</span>
+          <p class="thesis"><strong>Thesis:</strong> <em>In Silico</em> Characterization of a PET-Degrading &alpha;/&beta; Hydrolase from <em>Comamonas testosteroni</em>, and Recombinant Vector Construction for Heterologous Expression in <em>E. coli</em> BL21(DE3). Supervisor: Prof. Kazi Faisal Hoque, PhD.</p>
+        </div>
+        <div class="edu card reveal">
+          <span class="date">2020</span>
+          <h3>Higher Secondary Certificate (HSC)</h3>
+          <p class="org">Cox's Bazar Government College, Bangladesh</p>
+          <span class="badge badge-teal">GPA 5.00 / 5.00</span>
+        </div>
+        <div class="edu card reveal">
+          <span class="date">2017</span>
+          <h3>Secondary School Certificate (SSC)</h3>
+          <p class="org">Cox's Bazar Government Girls' High School, Bangladesh</p>
+          <span class="badge badge-teal">GPA 5.00 / 5.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p class="prose">For research collaboration, lab opportunities or questions about my work, write to <a href="mailto:israt.t.niharika@gmail.com">israt.t.niharika@gmail.com</a>.</p>
-</section>
-</main>
+  <!-- ============ SKILLS ============ -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">06 &middot; Skills</span><h2>Technical skills</h2></div>
+      <div class="skill-grid">
+        <div class="skill card reveal"><h3><i class="fa-solid fa-dna"></i> Molecular biology</h3><div class="tags"><span>DNA &amp; plasmid extraction</span><span>PCR</span><span>Restriction digestion &amp; ligation</span><span>Competent cells</span><span>Bacterial transformation</span><span>Sanger sequencing</span><span>pET-21(a+) vector construction</span><span>Expression in E. coli BL21(DE3)</span></div></div>
+        <div class="skill card reveal"><h3><i class="fa-solid fa-bacterium"></i> Microbiology</h3><div class="tags"><span>Sample preparation</span><span>Bacterial culture &amp; identification</span><span>Aseptic handling &amp; sterilisation</span></div></div>
+        <div class="skill card reveal"><h3><i class="fa-solid fa-vial"></i> Protein &amp; analytical</h3><div class="tags"><span>SDS-PAGE</span><span>HPLC &amp; chromatography</span><span>UV&ndash;visible spectroscopy</span><span>Colorimetric assays</span></div></div>
+        <div class="skill card reveal"><h3><i class="fa-solid fa-laptop-code"></i> Bioinformatics</h3><div class="tags"><span>AlphaFold v3</span><span>Homology modelling</span><span>Molecular docking</span><span>Structure-based drug design</span><span>Primer design</span><span>Codon optimisation</span><span>SNP &amp; variant analysis (NCBI)</span></div></div>
+        <div class="skill card reveal"><h3><i class="fa-solid fa-chart-line"></i> Data &amp; computing</h3><div class="tags"><span>Python</span><span>GraphPad Prism</span><span>Microsoft Excel</span><span>LaTeX</span><span>Data analysis &amp; visualisation</span></div></div>
+        <div class="skill card reveal"><h3><i class="fa-solid fa-shield-halved"></i> Quality &amp; compliance</h3><div class="tags"><span>Good Laboratory Practice (GLP)</span><span>GMP workflows</span><span>Data integrity &amp; documentation</span></div></div>
+      </div>
+    </div>
+  </section>
 
-<footer>© <span id="year">2026</span> Israt Tamanna Niharika · University of Rajshahi, Bangladesh</footer>
-<script src="script.js"></script>
+  <!-- ============ LEADERSHIP & VOLUNTEERING ============ -->
+  <section class="section" id="leadership">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">07 &middot; Leadership</span><h2>Leadership &amp; service</h2></div>
+      <div class="lead-grid">
+        <div class="lead card reveal">
+          <div class="lead-ic"><i class="fa-solid fa-people-group"></i></div>
+          <h3>Head, Research &amp; Innovation Committee</h3>
+          <p class="org">HG-Omics, University of Rajshahi &middot; <span class="placeholder">[start date]</span> &ndash; present</p>
+          <p>Lead the committee that plans and runs the organisation's research activities, introduce students new to the biological sciences to real research, and organise research-skills sessions and journal discussions.</p>
+        </div>
+        <div class="lead card reveal">
+          <div class="lead-ic"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h3>Peer Research Mentor</h3>
+          <p class="org">Dept. of Genetic Engineering &amp; Biotechnology, University of Rajshahi &middot; 2025 &ndash; present</p>
+          <p>Guide final-year undergraduates through their thesis projects and train juniors in core protocols: DNA and plasmid extraction, PCR, gel electrophoresis, competent-cell preparation and transformation.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-head reveal"><i class="fa-solid fa-hand-holding-heart"></i> Volunteering &amp; community</h3>
+      <div class="vol-grid">
+        <div class="vol card reveal"><h4>Volunteer Teacher</h4><p class="org">Swapnobritto Pathchakra &middot; <span class="placeholder">[start date]</span> &ndash; present</p><p>Teach children from low-income families, with an emphasis on science, and encourage girls in particular to stay in school.</p></div>
+        <div class="vol card reveal"><h4>Volunteer, Educational Support Initiative</h4><p class="org">Nabojagoron Foundation &middot; 2022 &ndash; 2024</p><p>Ran learning sessions and mentoring for underprivileged children and helped organise community education activities.</p></div>
+        <div class="vol card reveal"><h4>Volunteer, Bangladesh Biology Olympiad</h4><p class="org">2021 &ndash; 2023</p><p>Supported regional and national rounds: participant coordination, event logistics and science outreach for school students.</p></div>
+        <div class="vol card reveal"><h4>Voluntary Blood Donor</h4><p class="org">Ongoing</p><p>Regular donor through voluntary blood donation programmes supporting emergency care.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HONOURS & TRAINING ============ -->
+  <section class="section alt" id="honours">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">08 &middot; Recognition</span><h2>Honours &amp; training</h2></div>
+      <div class="two-col">
+        <div class="card list-card reveal">
+          <h3><i class="fa-solid fa-trophy"></i> Honours &amp; distinctions</h3>
+          <ul class="fancy">
+            <li><strong>Shortlisted</strong>, National Science and Technology (NST) Research Fellowship 2026&ndash;2027, Ministry of Science and Technology, Government of Bangladesh.</li>
+            <li><strong>First girl from my village</strong> to complete a university degree, at a leading national public university.</li>
+            <li>Perfect GPA (5.00/5.00) in both SSC and HSC public examinations; consistently placed 1st&ndash;3rd in class throughout school.</li>
+          </ul>
+        </div>
+        <div class="card list-card reveal">
+          <h3><i class="fa-solid fa-certificate"></i> Training &amp; conferences</h3>
+          <ul class="fancy">
+            <li><strong>SciensPur, Cell Biology</strong> (Fall 2024), Lakshmi Mittal and Family South Asian Institute, Harvard University.</li>
+            <li><strong>SciensPur, Molecular Genetics</strong> (Fall 2023), Lakshmi Mittal and Family South Asian Institute, Harvard University.</li>
+            <li>Three-day hands-on training: Research Methodology and Computer-Aided Drug Design, ABCD Laboratory, Bangladesh.</li>
+            <li>International Scientific Conference 2024, &ldquo;Advances and Challenges through Translational Research in Biological Sciences&rdquo;, University of Rajshahi.</li>
+            <li>GEB Journal Club seminars (2024), University of Rajshahi.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head reveal"><span class="kicker">09 &middot; Contact</span><h2>Let's connect</h2></div>
+      <p class="contact-lead reveal">I welcome conversations about research collaborations, graduate opportunities and science outreach.</p>
+      <div class="contact-grid">
+        <a class="contact-card card reveal" href="mailto:israt.t.niharika@gmail.com"><i class="fa-solid fa-envelope"></i><span>Email</span><small>israt.t.niharika@gmail.com</small></a>
+        <a class="contact-card card reveal" href="https://www.linkedin.com/in/israt-tamanna-niharika-454854238/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span><small>israt-tamanna-niharika</small></a>
+        <a class="contact-card card reveal" href="https://orcid.org/0009-0002-6196-1035" target="_blank" rel="noopener"><i class="ai ai-orcid"></i><span>ORCID</span><small>0009-0002-6196-1035</small></a>
+        <a class="contact-card card reveal" href="https://www.researchgate.net/profile/Israt-Niharika-2" target="_blank" rel="noopener"><i class="ai ai-researchgate"></i><span>ResearchGate</span><small>Israt-Niharika-2</small></a>
+        <a class="contact-card card reveal" href="https://bit.ly/4n2DUfw" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i><span>Google Scholar</span><small>View profile</small></a>
+        <div class="contact-card card reveal"><i class="fa-solid fa-location-dot"></i><span>Location</span><small>Dept. of Genetic Engineering &amp; Biotechnology, University of Rajshahi, Bangladesh</small></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Israt Tamanna Niharika. All rights reserved.</p>
+      <a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Citation copied</div>
+  <script src="script.js"></script>
 </body>
 </html>
